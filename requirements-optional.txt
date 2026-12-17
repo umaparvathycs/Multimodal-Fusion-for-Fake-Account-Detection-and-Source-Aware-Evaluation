@@ -1,0 +1,6 @@
+# Install only if the corresponding supplementary experiment requires them.
+# Framework compatibility can depend on Python version, OS and CUDA runtime.
+
+tensorflow>=2.16,<2.19
+lightgbm>=4.0,<5.0
+sentence-transformers>=2.7,<6.0

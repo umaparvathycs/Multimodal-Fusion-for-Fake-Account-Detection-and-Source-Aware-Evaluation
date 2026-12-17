@@ -1,7 +1,6 @@
-# Twitter Bot Detection: Research Code and Reproducibility
+# Multimodal-Fusion-for-Fake-Account-Detection-and-Source-Aware-Evaluation
 
-This repository contains the source code for experiments on Twitter/X bot-account detection using profile information and related machine-learning methods.
-
+This repository contains the source code for experiments on Multimodal-Fusion-for-Fake-Account-Detection-and-Source-Aware-Evaluation
 **Important:** The datasets are not included in this repository. Users must obtain them from their respective sources and place the files in the local directory structure described below. Do not commit the downloaded datasets, raw account records, trained model files, or large generated outputs.
 
 ---
